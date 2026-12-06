@@ -1,0 +1,426 @@
+{
+ "reference": "Ephesians 4:25-27",
+ "version": "KJV",
+ "presenter": "Rayette Toles-Abdullah",
+ "org": "FBCG",
+ "theme": [
+  "Speak Truth",
+  "Settle Anger",
+  "Shut the Door"
+ ],
+ "scripture": [
+  {
+   "n": 25,
+   "marked": "**Wherefore** **putting away** **lying**, speak every man truth with his **neighbour**: for we are **members** **one of another**."
+  },
+  {
+   "n": 26,
+   "marked": "**Be ye angry**, and sin not: let not the sun **go down** upon your **wrath**:"
+  },
+  {
+   "n": 27,
+   "marked": "Neither give **place** to the devil."
+  }
+ ],
+ "transpose": [
+  {
+   "n": 25,
+   "parts": [
+    {
+     "text": "Therefore",
+     "orig": "Wherefore"
+    },
+    {
+     "text": " lay aside",
+     "orig": "putting away"
+    },
+    {
+     "text": " any falsehood",
+     "orig": "lying"
+    },
+    {
+     "text": ", speak every man truth with his fellow man",
+     "orig": "neighbour"
+    },
+    {
+     "text": ": for we are part of the body",
+     "orig": "members"
+    },
+    {
+     "text": " of each other",
+     "orig": "one of another"
+    },
+    {
+     "text": "."
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "parts": [
+    {
+     "text": "Be provoked",
+     "orig": "Be ye angry"
+    },
+    {
+     "text": ", and sin not: let not the sun set",
+     "orig": "go down"
+    },
+    {
+     "text": " upon your rage",
+     "orig": "wrath"
+    },
+    {
+     "text": ":"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "parts": [
+    {
+     "text": "neither give position",
+     "orig": "place"
+    },
+    {
+     "text": " to the devil."
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  {
+   "word": "Wherefore",
+   "strongs": "G1352",
+   "translit": "dió",
+   "definition": "through which thing, consequently, for which cause, **therefore**",
+   "source": "Blue Letter Bible, Strong’s Concordance",
+   "short": "therefore"
+  },
+  {
+   "word": "Putting away",
+   "strongs": "G659",
+   "translit": "apotíthēmi",
+   "definition": "to put away, **lay** apart (**aside**, down)",
+   "source": "Blue Letter Bible",
+   "short": "lay aside"
+  },
+  {
+   "word": "Lying",
+   "strongs": "G5579",
+   "translit": "pseûdos",
+   "definition": "a **falsehood**",
+   "source": "Strong’s Concordance",
+   "short": "a falsehood"
+  },
+  {
+   "word": "Neighbour",
+   "strongs": "G4139",
+   "translit": "plēsíon",
+   "definition": "**fellow** (as **man**, countryman, Christian or friend)",
+   "source": "Blue Letter Bible",
+   "short": "fellow man"
+  },
+  {
+   "word": "Members",
+   "strongs": "G3196",
+   "translit": "mélos",
+   "definition": "a limb or **part of the body**",
+   "source": "Blue Letter Bible",
+   "short": "part of the body"
+  },
+  {
+   "word": "One of another",
+   "strongs": "G240",
+   "translit": "allḗlōn",
+   "definition": "**each other**, mutual, one another",
+   "source": "Blue Letter Bible",
+   "short": "each other"
+  },
+  {
+   "word": "Be ye angry",
+   "strongs": "G3710",
+   "translit": "orgízō",
+   "definition": "**to provoke** or enrage, be angry",
+   "source": "Strong’s Concordance",
+   "short": "to provoke"
+  },
+  {
+   "word": "Go down",
+   "strongs": "G1931",
+   "translit": "epidýō",
+   "definition": "to **set** fully",
+   "source": "Blue Letter Bible",
+   "short": "to set"
+  },
+  {
+   "word": "Wrath",
+   "strongs": "G3950",
+   "translit": "parorgismós",
+   "definition": "**rage**",
+   "source": "Blue Letter Bible",
+   "short": "rage"
+  },
+  {
+   "word": "Place",
+   "strongs": "G5117",
+   "translit": "tópos",
+   "definition": "a spot, location (as a **position**, home, tract, etc.)",
+   "source": "Blue Letter Bible",
+   "short": "position"
+  }
+ ],
+ "context": {
+  "range": "vs 17-32",
+  "paragraphs": [
+   "Ephesians 4:17-32 is Paul’s instruction to put off the “old man” and put on the “new man” (vv. 22-24). Chapters 1-3 give our standing in Christ; chapters 4-6 give our walk. **UBD**",
+   "Paul quotes Zechariah 8:16 in vs 25 and Psalm 4:4 in vs 26. The church is one body (1 Cor 12:13); lies and uncontrolled anger harm the whole body, and unresolved anger gives the devil a foothold."
+  ],
+  "slideSummary": [
+   "Chapters 1-3: standing in Christ; 4-6: our walk",
+   "Put off the old man, put on the new (vv. 22-24)",
+   "“Wherefore” = because you are a new creation",
+   "Paul quotes Zech 8:16 and Ps 4:4"
+  ],
+  "cards": [
+   {
+    "big": "1-3",
+    "title": "Standing in Christ",
+    "sub": "Doctrine"
+   },
+   {
+    "big": "4:17-29",
+    "title": "Walk as a regenerated man",
+    "sub": "Unger outline"
+   },
+   {
+    "big": "4:1-5:21",
+    "title": "Unity and holiness",
+    "sub": "CSB outline"
+   }
+  ]
+ },
+ "crossRefs": [
+  "Colossians 3:8-10",
+  "James 1:19-20",
+  "Matthew 5:23-24",
+  "2 Corinthians 2:10-11",
+  "James 4:7"
+ ],
+ "author": {
+  "name": "Paul",
+  "bio": [
+   "Roman citizen, Tarsian, Hebrew, Pharisee; tentmaker **UBD**",
+   "Leading persecutor of Christians (Acts 7:58; 8:3)",
+   "Transformed on the Damascus road (Acts 9:4-5)",
+   "About three years in Ephesus (Acts 19; 20:31) **CSB**",
+   "Wrote Ephesians as a prisoner (Eph 3:1; 4:1)"
+  ],
+  "timeline": [
+   {
+    "label": "Tarsus",
+    "text": "Benjamite, Roman citizen, Pharisee"
+   },
+   {
+    "label": "Gamaliel",
+    "text": "Studied the law (Acts 22:3)"
+   },
+   {
+    "label": "Persecutor",
+    "text": "At Stephen’s stoning, c. A.D. 36"
+   },
+   {
+    "label": "Damascus",
+    "text": "Met Jesus (Acts 9)"
+   },
+   {
+    "label": "Ephesus",
+    "text": "About 3 years (Acts 19)"
+   },
+   {
+    "label": "Rome",
+    "text": "Wrote as a prisoner"
+   }
+  ]
+ },
+ "w": {
+  "who": {
+   "text": "Paul to the saints at Ephesus (1:1), Jew and Gentile believers now one body in Christ. **CSB**",
+   "slide": "Saints at Ephesus (1:1): Jew and Gentile believers, one body."
+  },
+  "what": {
+   "text": "Put away lying, speak truth; be angry but sin not; settle anger before sundown; give the devil no place.",
+   "slide": "Put away lying; be angry but sin not; settle it before sundown; give the devil no place."
+  },
+  "when": {
+   "text": "From Paul’s Roman imprisonment: A.D. 60-61 (CSB), A.D. 64 (Unger). Carried by Tychicus.",
+   "slide": "Roman imprisonment: A.D. 60-61 (CSB) / A.D. 64 (Unger). Carried by Tychicus."
+  },
+  "where": {
+   "text": "Written from a Roman prison to the Christians at Ephesus. **CSB**",
+   "slide": "From Rome to Ephesus, capital of Roman Asia (~500,000 people)."
+  },
+  "why": {
+   "text": "Because believers are members of one body, lying and unresolved anger tear the body apart and give Satan a foothold.",
+   "slide": "One body: lies and lingering anger give Satan a foothold."
+  },
+  "how": {
+   "text": "Through a letter from prison; by putting off the old man and putting on the new (vv. 22-24).",
+   "slide": "A letter from prison; put off the old, put on the new (James 4:7)."
+  }
+ },
+ "climate": [
+  "Ephesus was home to the Temple of Diana, magic arts, and the riot of Acts 19, where a crowd shouted for two hours. Today, social media and division make half-truths and lingering anger easy."
+ ],
+ "climateSlide": "Temple of Diana · magic arts · Acts 19 riot",
+ "lifeApplication": [
+  "As believers, we are one body in Christ. Telling lies and letting anger give the enemy a foothold in the church and in my family. I’m convicted to speak truth to others, even when it’s difficult, and to keep my anger in check. I do struggle with strategically thinking about how I can repay others for how they treated or insulted me, but the reality is anger gives the devil a playground to do his work. I will let my anger fester too. So, interpreting and dealing with anger quickly is impactful for me.",
+  "While taking the Spiritual Gift course, I found out that I have the spiritual gift of mercy showing. Still, I also have to remember and recognize when that mercy showing is sometimes my way of holding on to anger and not confronting others about it. I have to settle the anger. Anger is not a sin, and everyone gets angry. I should have used that opportunity to tell him how I felt.",
+  "I recall Jesus turning over a table or two during the cleansing of the temple (Matthew 21:12, Mark 11:15 and Luke 19:45), but his anger was toward sin and injustice, not personal insult. People be people-ing, so it’s best not to hold on to anger over personal insults. My takeaway from Ephesians 4:25–27 is to keep my emotions from taking over when confronted with transgression, and not let them fester. We have to be strategic – focus on the head, not the tail!"
+ ],
+ "applicationCards": [
+  {
+   "title": "Speak Truth",
+   "text": "We are one body. Lies give the enemy a foothold in my church and family."
+  },
+  {
+   "title": "Settle Anger",
+   "text": "My gift of mercy can become a cover for holding on to anger. Tell them how I feel."
+  },
+  {
+   "title": "Shut the Door",
+   "text": "Jesus was angry at sin, not insult. Focus on the head, not the tail!"
+  }
+ ],
+ "closing": {
+  "text": "And be ye kind one to another, tenderhearted, forgiving one another, even as God for Christ's sake hath forgiven you.",
+  "ref": "Ephesians 4:32"
+ },
+ "sources": [
+  "**UBD** – The New Unger's Bible Dictionary (Merrill F. Unger)",
+  "**CSB** – CSB Rainbow Study Bible",
+  "Strong, James. *Strong's Exhaustive Concordance of the Bible*, via Blue Letter Bible",
+  "*The Holy Bible*, King James Version"
+ ],
+ "inductive": {
+  "passage": "Ephesians 4:25-27",
+  "translation": "KJV",
+  "date": "November 14, 2026",
+  "observer": "Rayette",
+  "scripture": [
+   {
+    "n": 25,
+    "text": "Wherefore putting away lying, speak every man truth with his neighbour: for we are members one of another."
+   },
+   {
+    "n": 26,
+    "text": "Be ye angry, and sin not: let not the sun go down upon your wrath:"
+   },
+   {
+    "n": 27,
+    "text": "Neither give place to the devil."
+   }
+  ],
+  "who": [
+   [
+    "Paul",
+    "Author, prisoner of the Lord (4:1)"
+   ],
+   [
+    "Believers",
+    "Members one of another (v25)"
+   ],
+   [
+    "The devil",
+    "Seeks a place (v27)"
+   ]
+  ],
+  "what": [
+   "Put away lying (v25)",
+   "Speak truth to your neighbour (v25)",
+   "Be angry and sin not (v26)",
+   "Settle wrath before sundown (v26)",
+   "Give no place to the devil (v27)"
+  ],
+  "where": [
+   [
+    "Ephesus",
+    "The church receiving the letter"
+   ],
+   [
+    "Rome",
+    "Where Paul wrote from"
+   ]
+  ],
+  "when": [
+   [
+    "Before sundown",
+    "Deal with anger the same day (v26)"
+   ]
+  ],
+  "why": [
+   [
+    "Paul",
+    "We are members one of another (v25)"
+   ]
+  ],
+  "how": [
+   [
+    "Putting away",
+    "Lay aside lying like old clothes"
+   ]
+  ],
+  "keyWords": [
+   [
+    "Truth",
+    "25",
+    "Contrast to lying"
+   ],
+   [
+    "Angry / wrath",
+    "26",
+    "Anger must not linger"
+   ]
+  ],
+  "contrasts": [
+   [
+    "Lying",
+    "Truth"
+   ],
+   [
+    "Righteous anger",
+    "Sinful wrath"
+   ]
+  ],
+  "themes": [
+   {
+    "title": "Truth protects the body",
+    "text": "Because we are members one of another, a lie harms the whole body."
+   },
+   {
+    "title": "Anger with limits",
+    "text": "Anger is not always sin, but it must be settled quickly."
+   },
+   {
+    "title": "No foothold for the devil",
+    "text": "Unresolved anger gives the enemy a place."
+   }
+  ],
+  "crossRefs": [
+   "Zechariah 8:16",
+   "Psalm 4:4",
+   "Colossians 3:8-10",
+   "James 1:19-20"
+  ],
+  "questions": [
+   "Where am I tempted to tell 'small' lies?",
+   "Is my silence really mercy, or held anger?"
+  ],
+  "actions": [
+   "Settle conflicts the same day",
+   "Speak truth in love"
+  ],
+  "prayer": "Lord, help me speak truth, settle my anger, and give the enemy no place. In Jesus’ name, amen."
+ },
+ "script": "Today we're studying Ephesians chapter 4, verses 25 through 27.\nPaul gives us three powerful instructions for our relationships and being one body in Christ: Speak truth, settle anger, and shut the door.\nLet's begin with the Scripture from the King James Version.\nVerse 25 says, \"Wherefore putting away lying, speak every man truth with his neighbour: for we are members one of another.\"\nVerse 26 says, \"Be ye angry, and sin not: let not the sun go down upon your wrath.\"\nAnd verse 27 says, \"Neither give place to the devil.\"\nTo understand Paul's message, we need to look at the context.\nIn Ephesians chapters 1 through 3, Paul teaches us about our standing in Christ. In chapters 4 through 6, he teaches us how we should walk as believers.\nJust before these verses, Paul tells us to put off the old man and put on the new man.\nThat's why verse 25 begins with \"Wherefore,\" meaning \"therefore.\" Because we belong to Christ, our words, our attitudes, and our reactions must change.\nLet's examine a few key words.\n\"Putting away\" means to lay aside, like removing old clothing.\n\"Members\" means parts of a body. Paul reminds us that believers are connected to one another.\n\"Wrath\" refers to rage or intense anger.\nAnd \"place\" means a position or opportunity.\nWhen we put these definitions together, Paul's message becomes clear.\nLay aside dishonesty. Speak truth to one another because we belong to the same body. When you become angry, do not allow your anger to lead you into sin. Don't hold on to resentment, and don't give the devil an opportunity to create division.\nNow, let's consider who wrote this letter.\nThe Apostle Paul was a Roman citizen, a Pharisee, and a tentmaker. Before his conversion, he persecuted Christians. But after encountering Jesus on the road to Damascus, his life was transformed.\nDuring his third missionary journey, Paul spent approximately three years in Ephesus, preaching and teaching about Jesus Christ.\nHe developed a deep love and concern for the believers there.\nYears later, during his imprisonment in Rome, Paul wrote the letter to the Ephesians. His faithful friend Tychicus delivered the letter.\nPaul wanted believers, both Jews and Gentiles, to understand that they were united as one body in Christ.\nAnd that's why his instructions about truth and anger were so important.\nA lie doesn't just affect the person telling it. It can damage trust throughout the body of Christ.\nAnger itself is not necessarily sin. But when we allow it to control our actions or remain unresolved, it can develop into bitterness and resentment.\nAnd that brings us to verse 27.\n\"Neither give place to the devil.\"\nUnresolved anger can become an open door for the enemy to create division in our families, friendships, workplaces, and churches.\nThis passage challenges me personally.\nSometimes I've called my silence mercy when, in reality, I was holding on to hurt and frustration.\nI've said, \"It's okay,\" when it really wasn't okay.\nBut remaining silent while allowing resentment to grow isn't resolving the problem.\nI'm learning that speaking the truth in love means having difficult conversations, dealing with anger appropriately, and choosing forgiveness.\nPaul's message is just as relevant today as it was when he wrote it.\nOur words matter.\nOur reactions matter.\nAnd the way we handle conflict affects more than just ourselves.\nAs believers, we are members of one body in Christ.\nSo let me leave you with three things to remember.\nSpeak truth.\nSettle anger.\nAnd shut the door.\nDon't allow dishonesty to destroy trust.\nDon't allow anger to harden your heart.\nAnd don't give the enemy a foothold in your relationships.\nPaul completes this thought in Ephesians chapter 4, verse 32, reminding us to be kind, tenderhearted, and forgiving one another, just as God, for Christ's sake, has forgiven us.\nWhen we choose truth, self-control, and forgiveness, we protect the unity of the body of Christ.\nThank you."
+}

@@ -1,0 +1,8 @@
+interface:
+  display_name: "Biblical Interpretation Studio"
+  short_description: "Turn one passage into a consistent study project"
+  brand_color: "#0F766E"
+  default_prompt: "Use $biblical-interpretation-studio to begin a paper-first Bible-study project from my passage and life application."
+
+policy:
+  allow_implicit_invocation: true

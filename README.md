@@ -72,22 +72,69 @@ The portable package uses a compact visual reference so it stays below [AWS Quic
 
 Published ZIP checksums are listed in [`dist/SHA256SUMS.txt`](dist/SHA256SUMS.txt).
 
+### Get the repository on your laptop
+
+If Git is installed, clone the repository and open its folder.
+
+**Windows — PowerShell**
+
+```powershell
+git clone https://github.com/raytoles/bible-study-video-skill.git
+Set-Location bible-study-video-skill
+```
+
+**macOS — Terminal**
+
+```bash
+git clone https://github.com/raytoles/bible-study-video-skill.git
+cd bible-study-video-skill
+```
+
+If Git is not installed, open the [repository homepage](https://github.com/raytoles/bible-study-video-skill), choose **Code > Download ZIP**, and extract the download:
+
+- **Windows:** In File Explorer, right-click the ZIP, choose **Extract All**, and open the extracted `bible-study-video-skill-main` folder in PowerShell.
+- **macOS:** In Finder, double-click the ZIP, open the extracted `bible-study-video-skill-main` folder, and use **New Terminal at Folder**. If that Finder command is unavailable, open Terminal, type `cd ` with a trailing space, drag the folder into Terminal, and press **Return**.
+
+Run the installation commands below from the repository's top-level folder—the folder containing `README.md`, `dist`, `skill`, and `training`.
+
 ### Codex
 
 Codex loads repository skills from `.agents/skills` and user skills from `~/.agents/skills`.
 
-Repository installation:
+#### Install for only the current project
+
+Use this option when the skill should be available only inside one project repository.
+
+**Windows — PowerShell**
 
 ```powershell
 New-Item -ItemType Directory -Force .agents\skills | Out-Null
 Copy-Item -Recurse .\skill\biblical-interpretation-studio .agents\skills\biblical-interpretation-studio
 ```
 
-User installation on Windows:
+**macOS — Terminal**
+
+```bash
+mkdir -p .agents/skills
+cp -R ./skill/biblical-interpretation-studio .agents/skills/
+```
+
+#### Install for your user account
+
+Use this option when the skill should be available to Codex in all your projects.
+
+**Windows — PowerShell**
 
 ```powershell
 New-Item -ItemType Directory -Force "$HOME\.agents\skills" | Out-Null
 Copy-Item -Recurse .\skill\biblical-interpretation-studio "$HOME\.agents\skills\biblical-interpretation-studio"
+```
+
+**macOS — Terminal**
+
+```bash
+mkdir -p "$HOME/.agents/skills"
+cp -R ./skill/biblical-interpretation-studio "$HOME/.agents/skills/"
 ```
 
 Invoke it with `$biblical-interpretation-studio` or describe a matching Bible-study project. If Codex does not list the skill after installation, restart Codex.
@@ -102,16 +149,39 @@ For a project-level installation, copy the folder to:
 .claude/skills/biblical-interpretation-studio/SKILL.md
 ```
 
-PowerShell:
+**Windows — PowerShell**
 
 ```powershell
 New-Item -ItemType Directory -Force .claude\skills | Out-Null
 Copy-Item -Recurse .\skill\biblical-interpretation-studio .claude\skills\biblical-interpretation-studio
 ```
 
+**macOS — Terminal**
+
+```bash
+mkdir -p .claude/skills
+cp -R ./skill/biblical-interpretation-studio .claude/skills/
+```
+
+To make the skill available in every local Claude Code project, install it in your user folder instead.
+
+**Windows — PowerShell**
+
+```powershell
+New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
+Copy-Item -Recurse .\skill\biblical-interpretation-studio "$HOME\.claude\skills\biblical-interpretation-studio"
+```
+
+**macOS — Terminal**
+
+```bash
+mkdir -p "$HOME/.claude/skills"
+cp -R ./skill/biblical-interpretation-studio "$HOME/.claude/skills/"
+```
+
 Invoke it as `/biblical-interpretation-studio` or use natural language that matches its description. For Claude's Skills interface, upload [`dist/biblical-interpretation-studio.zip`](dist/biblical-interpretation-studio.zip) under **Customize > Skills**.
 
-Official references: [Claude Code power-user tips](https://support.claude.com/en/articles/14554000-claude-code-power-user-tips) and [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+Official references: [Extend Claude with skills](https://code.claude.com/docs/en/skills) and [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
 ### Kiro
 
@@ -123,25 +193,58 @@ Local workspace installation:
 .kiro/skills/biblical-interpretation-studio/SKILL.md
 ```
 
-PowerShell:
+**Windows — PowerShell**
 
 ```powershell
 New-Item -ItemType Directory -Force .kiro\skills | Out-Null
 Copy-Item -Recurse .\skill\biblical-interpretation-studio .kiro\skills\biblical-interpretation-studio
 ```
 
-You can also open **Agent Steering & Skills**, choose **Import a skill**, and paste the public GitHub URL to the `skill/biblical-interpretation-studio` subdirectory. Invoke the skill as `/biblical-interpretation-studio` or let Kiro activate it automatically.
+**macOS — Terminal**
+
+```bash
+mkdir -p .kiro/skills
+cp -R ./skill/biblical-interpretation-studio .kiro/skills/
+```
+
+To make the skill available in every local Kiro project, install it globally.
+
+**Windows — PowerShell**
+
+```powershell
+New-Item -ItemType Directory -Force "$HOME\.kiro\skills" | Out-Null
+Copy-Item -Recurse .\skill\biblical-interpretation-studio "$HOME\.kiro\skills\biblical-interpretation-studio"
+```
+
+**macOS — Terminal**
+
+```bash
+mkdir -p "$HOME/.kiro/skills"
+cp -R ./skill/biblical-interpretation-studio "$HOME/.kiro/skills/"
+```
+
+On either Windows or macOS, you can instead open **Agent Steering & Skills**, choose **Import a skill**, and paste this public skill URL:
+
+```text
+https://github.com/raytoles/bible-study-video-skill/tree/main/skill/biblical-interpretation-studio
+```
+
+Invoke the skill as `/biblical-interpretation-studio` or let Kiro activate it automatically.
 
 Official reference: [Kiro Agent Skills](https://kiro.dev/docs/cli/skills/)
 
 ### AWS Quick
 
-1. Download [`dist/biblical-interpretation-studio-quick.zip`](dist/biblical-interpretation-studio-quick.zip).
-2. In AWS Quick, open **Skills**.
-3. Choose **Create > From file** and upload the ZIP, or choose **From folder** and select the skill folder.
-4. Review the description, instructions, tools, and reference files.
-5. Choose **Try it** and run the test prompt below.
-6. When the result is satisfactory, publish and enable the skill.
+The AWS Quick steps are the same on Windows and macOS:
+
+1. Download [`dist/biblical-interpretation-studio-quick.zip`](dist/biblical-interpretation-studio-quick.zip). It normally appears in `C:\Users\<your-name>\Downloads` on Windows or `~/Downloads` on macOS unless you chose another location.
+2. Open AWS Quick and select **Skills**.
+3. Choose **Create > From file**.
+4. Select `biblical-interpretation-studio-quick.zip` from the Windows **Downloads** folder or the macOS **Downloads** folder. Do not extract this ZIP when using **From file**.
+5. Alternatively, choose **Create > From folder** and select the extracted `skill/biblical-interpretation-studio` folder.
+6. Review the description, instructions, tools, and reference files.
+7. Choose **Try it** and run the test prompt below.
+8. When the result is satisfactory, publish and enable the skill.
 
 Official reference: [Teach agents with skills in AWS Quick](https://docs.aws.amazon.com/quick/latest/userguide/working-with-skills.html)
 

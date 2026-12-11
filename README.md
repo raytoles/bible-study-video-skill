@@ -4,7 +4,7 @@ Create one coherent Bible-study project from a Scripture passage: a biblical int
 
 > The method is modeled on the Ephesians 4:25–27 project, “Speak Truth, Settle Anger, Shut the Door,” and follows the structure of the biblical interpretation class final paper.
 
-![An open Bible flowing into a paper, presentation, and video](training/assets/scripture-to-screen-hero.png)
+![From Scripture to Inductive Bible Study to Video training cover](training/assets/scripture-to-screen-hero.png)
 
 ## What the skill creates
 
@@ -72,7 +72,44 @@ The portable package uses a compact visual reference so it stays below [AWS Quic
 
 Published ZIP checksums are listed in [`dist/SHA256SUMS.txt`](dist/SHA256SUMS.txt).
 
-### Get the repository on your laptop
+### Easiest installation: no Git or terminal required
+
+You do **not** need Git, PowerShell, Terminal, or coding experience to use this skill. Choose the option for your app:
+
+| App | Easiest installation |
+|---|---|
+| **Codex** | Open Codex and paste the installation request below. Codex can install the public skill for you. |
+| **Claude** | [Download the standard skill ZIP](https://github.com/raytoles/bible-study-video-skill/raw/refs/heads/main/dist/biblical-interpretation-studio.zip), then open **Customize > Skills** and upload the ZIP. |
+| **Kiro** | Open **Agent Steering & Skills**, choose **Import a skill**, and paste the public skill URL shown below. |
+| **AWS Quick** | [Download the AWS Quick ZIP](https://github.com/raytoles/bible-study-video-skill/raw/refs/heads/main/dist/biblical-interpretation-studio-quick.zip), then choose **Skills > Create > From file** and select the ZIP without extracting it. |
+
+For Codex, paste this request into a chat:
+
+```text
+Use $skill-installer to install the Biblical Interpretation Studio skill from:
+https://github.com/raytoles/bible-study-video-skill/tree/main/skill/biblical-interpretation-studio
+```
+
+For Kiro, paste this URL into **Import a skill**:
+
+```text
+https://github.com/raytoles/bible-study-video-skill/tree/main/skill/biblical-interpretation-studio
+```
+
+After installation, restart the app if the skill does not appear immediately.
+
+### Optional: download the full repository
+
+The full repository includes the training deck, example project, finished video, documentation, and installation packages.
+
+Without Git, open the [repository homepage](https://github.com/raytoles/bible-study-video-skill), choose **Code > Download ZIP**, and extract the download:
+
+- **Windows:** Open the Downloads folder, right-click the ZIP, choose **Extract All**, and open the extracted `bible-study-video-skill-main` folder.
+- **macOS:** Open the Downloads folder and double-click the ZIP. Finder creates the extracted `bible-study-video-skill-main` folder beside it.
+
+The graphical installation methods above do not require you to open PowerShell or Terminal.
+
+### Optional: use Git and command-line installation
 
 If Git is installed, clone the repository and open its folder.
 
@@ -90,16 +127,13 @@ git clone https://github.com/raytoles/bible-study-video-skill.git
 cd bible-study-video-skill
 ```
 
-If Git is not installed, open the [repository homepage](https://github.com/raytoles/bible-study-video-skill), choose **Code > Download ZIP**, and extract the download:
-
-- **Windows:** In File Explorer, right-click the ZIP, choose **Extract All**, and open the extracted `bible-study-video-skill-main` folder in PowerShell.
-- **macOS:** In Finder, double-click the ZIP, open the extracted `bible-study-video-skill-main` folder, and use **New Terminal at Folder**. If that Finder command is unavailable, open Terminal, type `cd ` with a trailing space, drag the folder into Terminal, and press **Return**.
-
 Run the installation commands below from the repository's top-level folder—the folder containing `README.md`, `dist`, `skill`, and `training`.
 
 ### Codex
 
 Codex loads repository skills from `.agents/skills` and user skills from `~/.agents/skills`.
+
+For the easiest installation without Git, use the Codex chat request in [Easiest installation](#easiest-installation-no-git-or-terminal-required). The commands below are for people who prefer manual installation.
 
 #### Install for only the current project
 
@@ -143,6 +177,8 @@ Official reference: [Build skills for ChatGPT and Codex](https://learn.chatgpt.c
 
 ### Claude Code
 
+For installation without Git or command-line work, upload the [standard skill ZIP](https://github.com/raytoles/bible-study-video-skill/raw/refs/heads/main/dist/biblical-interpretation-studio.zip) under **Customize > Skills**. The commands below install the skill into a local Claude Code project.
+
 For a project-level installation, copy the folder to:
 
 ```text
@@ -179,13 +215,21 @@ mkdir -p "$HOME/.claude/skills"
 cp -R ./skill/biblical-interpretation-studio "$HOME/.claude/skills/"
 ```
 
-Invoke it as `/biblical-interpretation-studio` or use natural language that matches its description. For Claude's Skills interface, upload [`dist/biblical-interpretation-studio.zip`](dist/biblical-interpretation-studio.zip) under **Customize > Skills**.
+Invoke it as `/biblical-interpretation-studio` or use natural language that matches its description.
 
 Official references: [Extend Claude with skills](https://code.claude.com/docs/en/skills) and [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
 ### Kiro
 
 Kiro supports the open Agent Skills format.
+
+The easiest option does not require Git or a terminal. Open **Agent Steering & Skills**, choose **Import a skill**, and paste:
+
+```text
+https://github.com/raytoles/bible-study-video-skill/tree/main/skill/biblical-interpretation-studio
+```
+
+The commands below are for manual installation.
 
 Local workspace installation:
 
@@ -221,12 +265,6 @@ Copy-Item -Recurse .\skill\biblical-interpretation-studio "$HOME\.kiro\skills\bi
 ```bash
 mkdir -p "$HOME/.kiro/skills"
 cp -R ./skill/biblical-interpretation-studio "$HOME/.kiro/skills/"
-```
-
-On either Windows or macOS, you can instead open **Agent Steering & Skills**, choose **Import a skill**, and paste this public skill URL:
-
-```text
-https://github.com/raytoles/bible-study-video-skill/tree/main/skill/biblical-interpretation-studio
 ```
 
 Invoke the skill as `/biblical-interpretation-studio` or let Kiro activate it automatically.

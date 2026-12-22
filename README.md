@@ -288,23 +288,36 @@ Official reference: [Teach agents with skills in AWS Quick](https://docs.aws.ama
 
 ## First run
 
-Use this prompt and replace the bracketed fields:
+Copy this prompt and replace every bracketed field. If you are using a copyrighted translation such as the NKJV, paste the Scripture text you are authorized to provide.
 
 ```text
-Use the Biblical Interpretation Studio skill to begin a project on [PASSAGE] in [TRANSLATION].
+Use the Biblical Interpretation Studio skill to create a complete Bible-study project for [SCRIPTURE BOOK, CHAPTER, AND VERSES] using [TRANSLATION, SUCH AS NKJV].
 
-Presenter: [NAME]
-Audience: [CLASS, CHURCH GROUP, OR ONLINE AUDIENCE]
-Teaching length: [MINUTES]
-Output folder: [PATH]
+Begin with the biblical interpretation paper. The audience is [AUDIENCE], and the presentation should be about [NUMBER] minutes long.
+
+Use this title for both the presentation and video:
+[TITLE]
+
+Scripture text for [SCRIPTURE BOOK, CHAPTER, AND VERSES] from [TRANSLATION]:
+[PASTE THE ACTUAL SCRIPTURE TEXT]
 
 My life application:
-[YOUR OWN REFLECTION. INCLUDE WHAT THE PASSAGE CHALLENGES, WHERE YOU SEE IT IN LIFE, AND THE SPECIFIC CHANGE YOU WILL MAKE.]
+[ENTER YOUR AUTHENTIC REFLECTION, OR WRITE "INTERVIEW ME TO HELP DEVELOP MY LIFE APPLICATION."]
 
-Create the interpretation paper first. Stop after the paper and ask for my approval before creating the study, PowerPoint, or video script.
+Create a high-quality, high-resolution, modern, and vibrant presentation. Use modern cinematic photographs and images that support the passage and teaching points. Use Warm Ivory (#FFFFF0) or Palace Gold (#D4AF37) text over a Deep Aubergine (#2E0854) color theme.
+
+Optional title-page image:
+[ATTACH AN IMAGE AND WRITE "USE THE ATTACHED IMAGE," OR WRITE "NO ATTACHED IMAGE."]
+
+If an image is attached, use it on the presentation title page with the title, Scripture reference, and theme colors while keeping the subject recognizable.
+
+Save the project in:
+[OUTPUT FOLDER, OR WRITE "ASK ME WHERE TO SAVE IT."]
+
+Create the biblical interpretation paper first. Stop after the paper and ask for my approval before creating the inductive study, PowerPoint, or video script.
 ```
 
-If you do not have the life application yet, say so. The skill will research and outline the passage, then ask a short reflection interview before finalizing any artifact.
+If you do not have the life application yet, use the interview option in the prompt. The skill will ask reflection questions before finalizing the paper. You may also omit the optional title-page image.
 
 ## Recommended two-stage workflow
 

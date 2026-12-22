@@ -57,10 +57,11 @@ Have these inputs ready:
 
 1. Scripture passage and translation.
 2. Exact verse text when the selected translation requires permission and you want the full text reproduced.
-3. Presenter name and audience.
-4. Desired teaching length.
-5. Your authentic life application. The skill will never invent a testimony or personal experience.
-6. An output folder the agent can write to.
+3. Audience and desired teaching length.
+4. One title to use for both the presentation and video.
+5. Your authentic life application, or a request for a short reflection interview. The skill will never invent a testimony or personal experience.
+6. Presentation direction: visual style, your preferred theme colors with hex codes, and an optional title-page image.
+7. An output folder the agent can write to, or a request for the agent to ask where to save the project.
 
 KJV is the safest default for a public-domain English text in the United States. For copyrighted translations, supply authorized text or ask the skill to use references, short quotations, and paraphrase.
 
@@ -304,7 +305,10 @@ Scripture text for [SCRIPTURE BOOK, CHAPTER, AND VERSES] from [TRANSLATION]:
 My life application:
 [ENTER YOUR AUTHENTIC REFLECTION, OR WRITE "INTERVIEW ME TO HELP DEVELOP MY LIFE APPLICATION."]
 
-Create a high-quality, high-resolution, modern, and vibrant presentation. Use modern cinematic photographs and images that support the passage and teaching points. Use Warm Ivory (#FFFFF0) or Palace Gold (#D4AF37) text over a Deep Aubergine (#2E0854) color theme.
+Preferred presentation theme colors:
+[ENTER YOUR COLORS WITH HEX CODES, OR WRITE "USE THE DEFAULT: WARM IVORY (#FFFFF0) OR PALACE GOLD (#D4AF37) TEXT OVER DEEP AUBERGINE (#2E0854)."]
+
+Create a high-quality, high-resolution, modern, and vibrant presentation. Use modern cinematic photographs and images that support the passage and teaching points. Apply the preferred theme colors above with strong contrast and readable text.
 
 Optional title-page image:
 [ATTACH AN IMAGE AND WRITE "USE THE ATTACHED IMAGE," OR WRITE "NO ATTACHED IMAGE."]

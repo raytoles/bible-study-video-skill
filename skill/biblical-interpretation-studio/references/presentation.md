@@ -23,7 +23,8 @@ Adapt the count to the passage. Do not add slides merely to reach twelve.
 
 ## Visual direction
 
-- Use the Ephesians v2 deck as the visual benchmark: cinematic image-led compositions, deep navy and blue-green fields, small gold section labels, strong white titles, aqua accents, and thin white framing lines.
+- Honor the user's preferred theme colors and supplied hex codes throughout the deck. If the user does not specify a palette, use the house default: Warm Ivory (`#FFFFF0`) or Palace Gold (`#D4AF37`) text over Deep Aubergine (`#2E0854`).
+- Use the Ephesians v2 deck as the visual benchmark for cinematic image-led compositions, small section labels, strong titles, restrained accents, thin framing lines, and clear visual progression. Do not copy its palette when the user has chosen different theme colors.
 - Prefer one full-height or full-bleed editorial image when the visual meaning changes. Keep text editable and outside the image.
 - Use Montserrat as the portable sans-serif family. Reserve Georgia for Scripture or limited quotation emphasis.
 - Use strong contrast, large titles, generous negative space, and simple flat geometry.

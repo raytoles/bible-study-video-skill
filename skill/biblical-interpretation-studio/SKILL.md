@@ -26,7 +26,10 @@ Confirm or reasonably infer:
 - Exact verse text when a copyrighted translation will be reproduced and the user has not supplied an authorized source. Otherwise use verse references, brief quotations, and accurate paraphrase.
 - Author or presenter name. Ask when it is not provided.
 - Audience, desired duration, and whether the project is for a class, church group, or online audience. Default to a ten-minute presentation.
+- One shared title for the presentation and video. Ask for one when it is not provided, or propose a concise title for approval.
 - The user's life application. Never invent a personal experience, conviction, testimony, relationship, or action.
+- Presentation direction, including the requested visual style and user-selected theme colors with hex codes. If no palette is supplied, use the house default: Warm Ivory (`#FFFFF0`) or Palace Gold (`#D4AF37`) text over Deep Aubergine (`#2E0854`). Honor an attached title-page image when the user supplies one, while preserving subject recognition and readable title treatment.
+- The output folder, or whether the user wants to be asked where to save the project.
 
 If the user has not supplied a life application, research and outline the passage, then ask a short reflection interview:
 

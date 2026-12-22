@@ -36,19 +36,35 @@ Use the platform's normal invocation:
 Paste this prompt:
 
 ```text
-Use the Biblical Interpretation Studio skill to begin a Bible-study project on James 1:19-20 in the KJV.
+Use the Biblical Interpretation Studio skill to create a complete Bible-study project for James 1:19–20 using the KJV.
 
-Presenter: Training Demo
-Audience: Adult Bible-study leaders
-Teaching length: 10 minutes
-Output folder: ./demo-output
+Begin with the biblical interpretation paper. The audience is adult Bible-study leaders, and the presentation should be about 10 minutes long.
 
-For this training run, use a non-personal application about listening fully before responding, slowing down when emotions rise, and choosing a calm response. Do not invent a personal story.
+Use this title for both the presentation and video:
+Quick to Hear, Slow to Speak
 
-Create the interpretation paper first. Stop after the paper and ask for approval before creating the study, PowerPoint, or video script.
+Scripture text for James 1:19–20 from the KJV:
+Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath:
+For the wrath of man worketh not the righteousness of God.
+
+My life application:
+For this training run, use a clearly non-personal application about listening fully before responding, slowing down when emotions rise, and choosing a calm response. Do not invent a personal story.
+
+Preferred presentation theme colors:
+Warm Ivory (#FFFFF0) or Palace Gold (#D4AF37) text over Deep Aubergine (#2E0854).
+
+Create a high-quality, high-resolution, modern, and vibrant presentation. Use modern cinematic photographs and images that support the passage and teaching points. Apply the preferred theme colors above with strong contrast and readable text.
+
+Optional title-page image:
+No attached image.
+
+Save the project in:
+./demo-output
+
+Create the biblical interpretation paper first. Stop after the paper and ask for my approval before creating the inductive study, PowerPoint, or video script.
 ```
 
-Call out the five inputs: passage, translation, presenter, audience and length, and life-application direction.
+Call out the complete brief: passage and translation, authorized Scripture text, audience and length, shared title, life-application direction, visual direction, optional cover image, output folder, and approval gate.
 
 ## 5:00–8:00 — Review the agent's plan
 
